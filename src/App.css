@@ -1,0 +1,188 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.register-box {
+  width: 420px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.register-box h1,
+.register-box h2 {
+  text-align: center;
+}
+
+.register-box h1 {
+  color: #2563eb;
+}
+
+.register-box h2 {
+  margin-bottom: 20px;
+}
+
+.register-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+.register-box input:focus,
+.register-box select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+
+/* Location Dropdown */
+
+.register-box label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #555;
+}
+
+.register-box select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 16px;
+  background: #f4f7fb;
+  color: #333;
+  cursor: pointer;
+}
+
+.register-box select option {
+  background: white;
+  color: #333;
+}
+
+
+/* Checkbox */
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.checkbox input {
+  width: auto;
+  margin: 0;
+}
+
+
+/* Register Button */
+
+.register-box button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.register-box button:hover {
+  background: #1d4ed8;
+}
+
+
+/* Login Text */
+
+.register-box p {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.register-box a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.register-box a:hover {
+  text-decoration: underline;
+}
+.dashboard{
+  min-height:100vh;
+  background:#f5f7fb;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 40px;
+  background:#2563eb;
+  color:white;
+}
+
+.logout-btn{
+  background:red;
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.welcome{
+  text-align:center;
+  margin-top:30px;
+}
+
+.search-box{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  margin:30px;
+}
+
+.search-box input{
+  width:350px;
+  padding:12px;
+}
+
+.search-box button{
+  padding:12px 20px;
+}
+
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-top:40px;
+}
+
+.card{
+  width:280px;
+  background:white;
+  border-radius:12px;
+  padding:20px;
+  box-shadow:0 0 10px rgba(0,0,0,.15);
+}
